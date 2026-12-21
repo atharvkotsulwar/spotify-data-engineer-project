@@ -1,0 +1,16 @@
+{
+	"name": "df-atharvspotifyproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "654172c4-9871-4498-ac25-ccefa57b4e0a",
+		"tenantId": "900ca604-ff95-49aa-8145-6a3ce82c57f8"
+	}
+}
